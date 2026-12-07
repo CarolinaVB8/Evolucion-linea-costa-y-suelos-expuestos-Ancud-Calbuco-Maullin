@@ -1,0 +1,160 @@
+﻿Iteración,Tramo,Acción,Detalle
+1,1,donar residual,400 m al 9
+1,21,partir por cruce,corte a 1350 m -> id 10001
+1,31,partir por cruce,corte a 300 m -> id 10002
+1,53,partir por cruce,corte a 325 m -> id 10003
+1,64,partir por cruce,corte a 550 m -> id 10004
+1,65,partir por cruce,corte a 550 m -> id 10005
+1,70,recortar residual,225 m -> id 10006
+1,73,donar residual,102 m al 74
+1,83,recortar residual,249 m -> id 10007
+1,100,partir por cruce,corte a 275 m -> id 10008
+1,101,recortar residual,121 m -> id 10009
+1,102,donar residual,151 m al 103
+1,105,recortar residual,250 m -> id 10010
+1,108,partir por cruce,corte a 925 m -> id 10011
+1,111,partir por cruce,corte a 100 m -> id 10012
+1,120,recortar residual,100 m -> id 10013
+1,135,partir por cruce,corte a 525 m -> id 10014
+1,136,recortar residual,150 m -> id 10015
+1,138,recortar residual,125 m -> id 10016
+1,139,recortar residual,1000 m -> id 10017
+1,141,donar residual,116 m al 142
+1,149,donar residual,100 m al 148
+1,151,recortar residual,418 m -> id 10018
+1,159,partir por cruce,corte a 200 m -> id 10019
+1,163,recortar residual,625 m -> id 10020
+1,178,partir por cruce,corte a 1275 m -> id 10021
+1,184,donar residual,200 m al 183
+1,189,recortar residual,225 m -> id 10022
+1,198,recortar residual,222 m -> id 10023
+1,208,recortar residual,100 m -> id 10024
+1,212,donar residual,133 m al 213
+1,214,partir por cruce,corte a 1700 m -> id 10025
+1,216,donar residual,1445 m al 217
+1,221,donar residual,121 m al 222
+1,224,donar residual,144 m al 225
+1,234,recortar residual,275 m -> id 10026
+1,242,donar residual,106 m al 243
+1,254,recortar residual,100 m -> id 10027
+1,255,partir por cruce,corte a 100 m -> id 10028
+1,261,partir por cruce,corte a 1950 m -> id 10029
+1,312,recortar residual,1125 m -> id 10030
+1,397,partir por cruce,corte a 1950 m -> id 10031
+1,405,recortar residual,275 m -> id 10032
+1,406,recortar residual,200 m -> id 10033
+1,411,partir por cruce,corte a 1625 m -> id 10034
+1,439,recortar residual,150 m -> id 10035
+1,445,recortar residual,100 m -> id 10036
+1,446,partir por cruce,corte a 1500 m -> id 10037
+1,456,donar residual,100 m al 455
+1,459,partir por cruce,corte a 1350 m -> id 10038
+1,471,donar residual,109 m al 461
+1,473,donar residual,406 m al 474
+1,494,donar residual,100 m al 493
+1,499,donar residual,114 m al 500
+1,517,recortar residual,250 m -> id 10039
+1,530,donar residual,101 m al 531
+1,549,partir por cruce,corte a 500 m -> id 10040
+1,550,recortar residual,127 m -> id 10041
+1,591,donar residual,107 m al 592
+1,608,recortar residual,100 m -> id 10042
+1,609,recortar residual,150 m -> id 10043
+1,688,recortar residual,176 m -> id 10044
+1,690,recortar residual,110 m -> id 10045
+1,728,recortar residual,100 m -> id 10046
+1,729,recortar residual,175 m -> id 10047
+1,749,recortar residual,102 m -> id 10048
+1,795,donar residual,456 m al 796
+1,815,recortar residual,575 m -> id 10049
+1,817,recortar residual,600 m -> id 10050
+1,830,recortar residual,199 m -> id 10051
+1,831,recortar residual,308 m -> id 10052
+1,834,partir por cruce,corte a 325 m -> id 10053
+1,835,recortar residual,200 m -> id 10054
+1,837,donar residual,100 m al 836
+1,845,donar residual,425 m al 849
+1,850,partir por cruce,corte a 1400 m -> id 10055
+1,854,partir por cruce,corte a 225 m -> id 10056
+1,902,recortar residual,108 m -> id 10057
+1,903,partir por cruce,corte a 225 m -> id 10058
+1,904,donar residual,590 m al 897
+1,905,recortar residual,150 m -> id 10059
+1,907,partir por cruce,corte a 825 m -> id 10060
+1,931,recortar residual,153 m -> id 10061
+1,945,recortar residual,152 m -> id 10062
+1,948,partir por cruce,corte a 800 m -> id 10063
+1,979,recortar residual,257 m -> id 10064
+1,980,recortar residual,125 m -> id 10065
+1,983,donar residual,100 m al 982
+1,984,recortar residual,179 m -> id 10066
+1,996,donar residual,875 m al 995
+1,1013,partir por cruce,corte a 900 m -> id 10067
+1,1043,recortar residual,650 m -> id 10068
+1,1046,donar residual,150 m al 1045
+1,1068,donar residual,100 m al 1067
+1,1104,recortar residual,100 m -> id 10069
+1,1111,recortar residual,179 m -> id 10070
+1,1123,donar residual,250 m al 1122
+1,1141,recortar residual,175 m -> id 10071
+1,1150,recortar residual,433 m -> id 10072
+1,1153,recortar residual,101 m -> id 10073
+1,1160,donar residual,100 m al 1159
+1,1176,partir por cruce,corte a 100 m -> id 10074
+1,1183,donar residual,100 m al 1192
+2,53,recortar residual,100 m -> id 10075
+2,65,recortar residual,100 m -> id 10076
+2,73,recortar residual,300 m -> id 10077
+2,100,recortar residual,100 m -> id 10078
+2,101,recortar residual,100 m -> id 10079
+2,138,donar residual,150 m al 10016
+2,149,recortar residual,200 m -> id 10080
+2,163,partir por cruce,corte a 1100 m -> id 10081
+2,208,donar residual,250 m al 10024
+2,212,donar residual,100 m al 213
+2,234,partir por cruce,corte a 1000 m -> id 10082
+2,242,donar residual,225 m al 243
+2,405,recortar residual,150 m -> id 10083
+2,456,donar residual,100 m al 455
+2,459,recortar residual,200 m -> id 10084
+2,494,recortar residual,275 m -> id 10085
+2,795,recortar residual,325 m -> id 10086
+2,830,donar residual,300 m al 10051
+2,854,donar residual,100 m al 853
+2,902,recortar residual,125 m -> id 10087
+2,931,partir por cruce,corte a 625 m -> id 10088
+2,980,donar residual,100 m al 10065
+2,996,donar residual,225 m al 995
+2,1046,donar residual,475 m al 1045
+2,1068,donar residual,100 m al 1067
+2,1104,partir por cruce,corte a 225 m -> id 10089
+2,1123,donar residual,100 m al 1122
+2,1150,donar residual,100 m al 10072
+2,10004,recortar residual,100 m -> id 10090
+2,10006,recortar residual,100 m -> id 10091
+2,10028,recortar residual,125 m -> id 10092
+2,10038,recortar residual,125 m -> id 10093
+2,10055,recortar residual,125 m -> id 10094
+3,73,donar residual,200 m al 10077
+3,149,partir por cruce,corte a 100 m -> id 10095
+3,208,donar residual,125 m al 10024
+3,242,donar residual,400 m al 241
+3,405,donar residual,100 m al 10032
+3,456,donar residual,125 m al 455
+3,459,partir por cruce,corte a 325 m -> id 10096
+3,830,partir por cruce,corte a 1575 m -> id 10097
+3,902,recortar residual,300 m -> id 10098
+3,931,recortar residual,100 m -> id 10099
+3,980,donar residual,100 m al 10065
+3,1046,donar residual,100 m al 1045
+3,1104,recortar residual,100 m -> id 10100
+3,1123,donar residual,100 m al 1122
+4,405,donar residual,100 m al 10032
+4,456,donar residual,425 m al 455
+4,980,donar residual,100 m al 10065
+4,1046,recortar residual,169 m -> id 10101
+4,10097,recortar residual,125 m -> id 10102
+4,10098,donar residual,125 m al 10057
+5,405,donar residual,150 m al 10032
+5,980,donar residual,100 m al 10065
+5,1046,recortar residual,600 m -> id 10103
